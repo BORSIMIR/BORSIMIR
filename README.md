@@ -1,182 +1,292 @@
+
 <div align="center">
 
-### Building practical AI-assisted business systems, backend integrations, and workflow automation.
+# Hi, I'm Dale Andrew Abila 👋
+
+### Full-Stack Software Engineer
+
+**Enterprise Systems · AI Integration · System Integration · Automation**
+
+Building practical, secure, and maintainable software solutions that support real business operations.
 
 <p>
   <a href="mailto:daleabila003@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://dale-abila-portfolio.lovable.app/">
-    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/dale-andrew-abila-242924234/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
+📍 Philippines | 🌏 Open to Remote Work & International Relocation
+
 </div>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-I'm **Dale Andrew Abila**, an **AI Integration & Automation Engineer** with a strong **Full Stack .NET** engineering background.
+I'm a **Full-Stack Software Engineer** with over three years of professional experience in enterprise software development, system integration, database development, and AI-powered business automation.
 
-I have **3 years of software engineering experience** building enterprise business systems, backend integrations, workflow automation, and AI-assisted applications.
+I hold a **Bachelor of Science in Information Technology**, major in Service Management, from Batangas State University.
 
-My current work focuses on integrating AI capabilities into real business workflows using technologies such as **ASP.NET Core, C#, Python/FastAPI, SQL Server, REST APIs, local LLMs, and OpenAI-compatible model services**.
+My experience covers the development and maintenance of business applications, backend services, databases, secure APIs, and AI-assisted workflows.
 
-I enjoy working on the full engineering path behind AI-enabled systems:
+I currently work remotely as a Systems and Integration Engineer for an Australian company, developing intelligent enterprise applications using **C#, ASP.NET Core, Python, FastAPI, SQL Server, JavaScript, and LLM technologies**.
 
-**Business Data → Backend APIs → Authentication & Authorization → AI Processing → Validation → Human Review → Application UI**
-
----
-
-## 🤖 Current Focus
-
-- AI and LLM integration for business applications
-- Workflow and process automation
-- CRM-aware AI processing
-- Structured LLM outputs and validation
-- Human-in-the-loop AI workflows
-- Secure backend and API integration
-- Local / self-hosted AI experimentation
-- ASP.NET Core and enterprise application development
+I value practical problem-solving, continuous learning, software reliability, security, and responsible AI-assisted engineering.
 
 ---
 
-## 💼 Professional Engineering Work
+## 🎯 Engineering Focus
 
-### AI-Assisted Business Workflows
-
-At **Sheds n Homes**, I work on AI-assisted functionality around ShedAdmin and ShedAdminAgents.
-
-Recent completed work includes:
-
-- AI-assisted Sales email processing
-- Business-relevance classification
-- CRM-aware email categorization and summarization
-- Customer, Enquiry, and Project context retrieval
-- Secure ShedAdmin ↔ ShedAdminAgents REST API integration
-- Structured AI output validation and deterministic fallback handling
-- Gmail ingestion and background processing
-- Authorization improvements for mailbox workflows
-- Local end-to-end validation through staff review
-
-I have also evaluated **local LLM runtimes and multi-agent orchestration** in isolated sandbox environments for possible future automation.
-
-> Professional/company implementations are described only at a high level. Private source code, credentials, customer data, and internal infrastructure are not published here.
-
-### Enterprise .NET Systems
-
-Previously, I architected and maintained **BTP_OneDB**, a centralized ASP.NET Core MVC and SQL Server business platform supporting multiple departments.
-
-Highlights:
-
-- 4 major modules
-- 25+ sub-modules
-- 50+ T-SQL stored procedures
-- 20+ core database tables
-- Authentication and role-based access
-- Procurement and approval workflows
-- Inventory and warehouse processes
-- Attendance and barcode workflows
-- Equipment calibration processes
-- Scheduled alerts and automated notifications
+- Full-stack web and enterprise application development
+- Backend engineering and REST API development
+- Database design and business data processing
+- AI integration and multi-agent applications
+- Business process and workflow automation
+- Enterprise system integration
+- Authentication, authorization, and application security
+- Technical troubleshooting and system maintenance
+- Software testing and application deployment
 
 ---
 
-## 🧠 AI & Automation
+## 💼 Professional Experience
+
+### Systems & Integration Engineer
+
+**Sheds n Homes — Australia**
+
+`July 2026 – Present | Remote · Contract`
+
+- Develop AI-powered applications integrated with enterprise CRM systems.
+- Build Python and FastAPI backend services integrated with ASP.NET Core applications through secure REST APIs.
+- Develop multi-agent workflows using LLM tool calling, structured outputs, configurable knowledge, and conversation memory.
+- Implement AI-assisted business intelligence for customer enquiries, projects, activities, and communications.
+- Develop intelligent email processing, classification, CRM record matching, and human review workflows.
+- Integrate local LLMs through OpenAI-compatible APIs.
+- Develop authenticated Chrome Extension applications for enterprise AI interactions.
+- Implement JWT/RS256 authentication, access control, and least-privilege security.
+- Support automated testing, cross-system troubleshooting, and Windows Server testing deployments.
+
+**Technologies:** Python, FastAPI, C#, ASP.NET Core, SQL Server, JavaScript, REST APIs, LLMs, Ollama, Gmail API, IIS, Docker.
+
+---
+
+### System Developer
+
+**Beltontotoku Philippines Inc.**
+
+`2024 – 2026 | Full-time · On-site`
+
+Developed and maintained **BTP_OneDB**, a centralized enterprise web platform supporting multiple departments within a manufacturing environment.
+
+Key responsibilities and implementations:
+
+- Enterprise application development using ASP.NET Core MVC and SQL Server.
+- Procurement management and multi-level approval workflows.
+- Supplier quotations, purchase orders, and incoming shipment management.
+- RFID-based attendance and employee timekeeping systems.
+- Warehouse inventory, barcode-based receiving, and stock management.
+- Equipment management and calibration tracking.
+- Database design, stored procedures, and operational reporting.
+- Role-based access control and automated notifications.
+- Application maintenance and technical troubleshooting.
+
+**Technologies:** C#, ASP.NET Core MVC, SQL Server, T-SQL, JavaScript, jQuery, Bootstrap, IIS.
+
+---
+
+### Senior Engineer Web Developer
+
+**Honda Philippines Inc.**
+
+`2023 – 2024 | Full-time · On-site`
+
+- Redesigned and enhanced the company website.
+- Developed an internal IT inventory management system.
+- Implemented IT asset tracking and approval workflows.
+- Automated acknowledgment processes and email notifications.
+- Supported application enhancements and database operations.
+
+**Technologies:** PHP, SQL Server, JavaScript, HTML, CSS.
+
+---
+
+## 🛠️ Technical Skills
+
+### Backend & API Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,fastapi,php,laravel" alt="Backend technologies" />
+</p>
+
+C# · .NET · ASP.NET Core MVC · ASP.NET Web API · Entity Framework Core · LINQ · Python · FastAPI · PHP · Laravel · REST APIs
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery" alt="Frontend technologies" />
+</p>
+
+JavaScript · HTML5 · CSS3 · Bootstrap · jQuery · AJAX · JSON · Razor · DataTables · jqGrid · Select2 · Chrome Extensions
+
+### Database & System Integration
+
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" alt="Database technologies" />
+</p>
+
+**Primary:** Microsoft SQL Server · T-SQL · Stored Procedures · Relational Database Design · Data Processing
+
+**Additional familiarity:** MySQL · PostgreSQL · Supabase
+
+**Integration:** REST APIs · Gmail API · CRM Integration · Cross-System Communication
+
+### AI & Automation
 
 <p>
   <img src="https://img.shields.io/badge/LLM_Integration-412991?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI_Automation-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Structured_Outputs-2563EB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Context_Engineering-0F766E?style=flat-square" />
-  <img src="https://img.shields.io/badge/Human--in--the--Loop-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI_Agents-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-0F766E?style=flat-square" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/LM_Studio-111827?style=flat-square" />
 </p>
 
----
+- Large Language Model integration
+- Multi-agent orchestration
+- LLM tool calling and structured outputs
+- Prompt engineering and context management
+- Knowledge retrieval and conversation memory
+- OpenAI-compatible APIs
+- Local and self-hosted LLMs
+- Human-in-the-loop workflows
+- AI-assisted software engineering
 
-## ⚙️ Backend & APIs
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,php,laravel" />
-</p>
-
-**ASP.NET Core · C# · ASP.NET MVC · Web API · Entity Framework Core · LINQ · Razor · Python · FastAPI · PHP · Laravel · REST APIs**
-
----
-
-## 🗄️ Data & Integration
+### Security & Software Quality
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens" />
+  <img src="https://img.shields.io/badge/RBAC-334155?style=flat-square" />
+  <img src="https://img.shields.io/badge/Automated_Testing-15803D?style=flat-square" />
 </p>
 
-**SQL Server · T-SQL · Stored Procedures · Query Optimization · MySQL · Gmail API · ASP.NET Identity · RBAC · Authentication & Authorization**
+Authentication & Authorization · ASP.NET Identity · Role-Based Access Control · JWT/RS256 · API Security · Least Privilege · Unit Testing · Integration Testing · Technical Troubleshooting
 
----
-
-## 🌐 Frontend
+### Development Tools & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,jquery" />
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,docker,linux,bash" alt="Development tools" />
 </p>
 
-**HTML5 · CSS3 · Bootstrap · JavaScript · jQuery · AJAX · JSON · jqGrid · Select2**
+Visual Studio · VS Code · Git · GitHub · Gitea · Docker · Docker Compose · Linux/WSL2 · Windows Server · IIS · Hyper-V
 
----
-
-## 🛠️ Tools & Platforms
+### Additional Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,docker" />
+  <img src="https://skillicons.dev/icons?i=nodejs,react,vue,angular,django,cloudflare" alt="Additional technologies" />
 </p>
 
-**Visual Studio · VS Code · Git · GitHub · Gitea · Docker · WSL · IIS · Hyper-V**
+Familiarity with Node.js, React, Vue.js, Angular, Django, and Cloudflare.
 
 ---
 
-## 🚀 What I'm Interested In
+## 🏗️ Engineering Approach
 
-I'm particularly interested in opportunities involving:
+I approach software development as an end-to-end engineering process:
 
-**AI Integration · Applied AI · AI Automation · Backend Engineering · LLM-enabled Business Systems · Systems Integration · Full Stack .NET Development**
+```text
+Business Requirements
+        ↓
+System & Database Design
+        ↓
+Backend Services & API Integration
+        ↓
+Authentication & Authorization
+        ↓
+Business Logic & AI Processing
+        ↓
+Frontend & User Experience
+        ↓
+Testing & Validation
+        ↓
+Deployment & Maintenance
+```
 
-My strongest value is combining traditional software engineering with modern AI capabilities — building the application, database, APIs, security boundaries, automation, and AI integration around a real business workflow.
+My goal is to deliver software that solves actual business problems while remaining secure, maintainable, and reliable.
+
+I use AI-assisted development tools to improve engineering efficiency while retaining human oversight, technical verification, and accountability.
 
 ---
 
-## 📊 GitHub
+## 🎓 Education
 
-I use GitHub for personal projects, technical experiments, utilities, and demonstrations of my software engineering work.
+**Bachelor of Science in Information Technology**
 
-My professional work at Sheds n Homes, Beltontotoku Philippines, and Honda Philippines includes private/internal business systems, so production source code and company repositories are not publicly exposed.
+Major in Service Management
 
-👉 [View my public repositories](https://github.com/BORSIMIR?tab=repositories)
+Batangas State University — Malvar Campus
+
+`2018 – 2023`
 
 ---
 
-## 📫 Connect
+## 🌏 Career Opportunities
+
+I am open to opportunities in:
+
+- Software Engineering
+- Full-Stack Development
+- Backend Development
+- .NET and Python Development
+- Systems and Integration Engineering
+- Enterprise Application Development
+- AI Integration and Automation
+- Technical Support and Solution Engineering
+- Database and Business Systems Development
+- IT Systems and Infrastructure Support
+
+**Work arrangements:** Remote · Hybrid · On-site
+
+**Location:** Philippines — willing to relocate internationally with employer-supported work authorization.
+
+---
+
+## 📂 GitHub Projects
+
+My public repositories contain personal projects, technical experiments, utilities, and demonstrations of software development concepts.
+
+My professional experience also includes private enterprise applications and internal business systems developed for employers and clients.
+
+> Confidential company source code, credentials, customer information, and internal infrastructure details are not published here. Professional implementations are described at a high level.
+
+[Explore my public repositories →](https://github.com/BORSIMIR?tab=repositories)
+
+---
+
+## 📫 Let's Connect
 
 <p align="center">
   <a href="mailto:daleabila003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Dale_Abila-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Dale_Abila-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://dale-abila-portfolio.lovable.app/">
-    <img src="https://img.shields.io/badge/View_Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/dale-andrew-abila-242924234/">
-    <img src="https://img.shields.io/badge/LinkedIn-Dale_Abila-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
 <div align="center">
 
-**AI Integration & Automation Engineer · Full Stack .NET Developer**
+**Full-Stack Software Engineer**
+
+Enterprise Systems · AI Integration · System Integration · Automation
 
 </div>
